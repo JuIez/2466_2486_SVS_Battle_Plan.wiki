@@ -10,6 +10,8 @@ State 2466 has just gone through a major shift, and the priority now should be *
 We want to build a stronger and more peaceful state, but in a way that gives everyone time to adjust.
 That means introducing changes **in phases**, not all at once.
 
+Current Singing Alliances are of right now: WLF, wlfAcademy, ICE and iceAcademy -- more will join as soon as the council exist.
+
 -----------------------------------
 
 
@@ -74,7 +76,7 @@ Introduce only the most important rules first: the ones that create **basic orde
 #### **Protection**
 
 * No attacks on the cities, resources, or infrastructure of signing alliances
-* Scouting remains allowed
+* Scouting remains allowed (1 Soilder Attacks counts as scouting)
 * Violations may result in disciplinary action
 
 #### **Conduct**
@@ -94,12 +96,3 @@ Introduce only the most important rules first: the ones that create **basic orde
 * Farms may only occupy positions if no main account wants them
 * If a main requests a slot currently occupied by a farm, the farm must yield it
 
-### **What should not happen yet**
-
-* No major rework of all event systems
-* No immediate expansion into every possible area of control
-
-### **Goal of this phase**
-
-* Create a stable baseline
-* Show that the state is becoming more organized without making it feel oppressive or rushed
