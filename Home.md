@@ -55,13 +55,6 @@ To avoid monopolies:
 * Protect specific high-value facilities
 * Protect certain level-based facilities, such as **Level 3 facilities only**
 
-### **Goal of this phase**
-
-* Reduce tension
-* Avoid overwhelming older and newer members alike
-* Keep working systems intact while the state settles
-* Make it clear that change is coming, but in a controlled and reasonable way
-
 -----------------------------------
 ## **Phase 1 — Establish Core Order**
 
