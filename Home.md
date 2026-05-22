@@ -22,13 +22,13 @@
 
 ## Strategy for rally leaders
 
-- UNK, pK, Fishy, Matt, Trixie, LadyGaladriel, Nico
+- UNK, pK, Fishy, Matt, ForTheEmporer, LadyGaladriel, Nico
 - UNK will active pets at 11:58 UTC. pK will activate pets at 13:50 UTC. Additional pet activation to be determined based on rally leader availability and duration of battle.
 - Your rally ratio for attack will be **48/4/48** with Bradley/Jero/Mia as heroes.
 - Your rally ratio for defense will be **60/40/0** with Edith/Gordon/Bradley as heroes.
 - After we secure the first garrison, **UNK will hold the castle first**.
 - After UNK, **pK is planned to take over as the second castle holder**.
-- After we take the first garrison, Trixie, pK and Fishy may jump to WLF to start counter rallies in case the enemy state manages to kick us out.
+- After we take the first garrison, LadyGaladriel, pK and Fishy may jump to WLF to start counter rallies in case the enemy state manages to kick us out.
 - Based on the result, we will either hold the castle with our strongest players or focus on counter rallies.
 - The goal is to make their biggest players use pets at the same time as UNK and pK.
 
