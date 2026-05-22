@@ -24,9 +24,9 @@
 - Your rally ratio for defense will be **60/40/0** with Edith/Gordon/Bradley as heroes.
 - After we secure the first garrison, **UNK will hold the castle first**.
 - After UNK, **pK is planned to take over as the second castle holder**, if confirmed.
-- After we take the first garrison, Trixie and Fishy may jump to WLF to start counter rallies in case the enemy state manages to kick us out.
+- After we take the first garrison, Trixie, pK and Fishy may jump to WLF to start counter rallies in case the enemy state manages to kick us out.
 - Based on the result, we will either hold the castle with our strongest players or focus on counter rallies.
-- The goal is to make their biggest players use pets at the same time as pK and UNK.
+- The goal is to make their biggest players use pets at the same time as UNK and pK.
 
 ## Strategy for rally joiners
 
