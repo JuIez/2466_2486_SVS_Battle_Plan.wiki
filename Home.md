@@ -43,10 +43,9 @@
     - For pK and UNK, use **Norah and Philly**, only 4+ stars. This might be changed to use the same heroes as for others.
     - For others: Jessie, Jasser, Seo, Reina, Jero, Bradley.
 
-  - **GARRISON Castle: RATIO 60/40/0**
+  - **DEFFENSE: RATIO 60/40/0**
 
-    - Best option: Norah, Ahmose, Lumak, Patrick as bonus sources — **only 4+ stars**. Each of them should be used **only once** in the squad.
-    - Good enough option: **Norah and Philly**, only 4+ stars.
+    - Best option: Gordon, Renee, Jessie/Jasser, SeoYoon as bonus sources — **only 4+ stars**. Each of them should be used **only once** in the squad.
 
 - Activate pets and, if possible, activate your city buffs. Use 10% deployment capacity buffs, or 20% if you can spare them.
 
