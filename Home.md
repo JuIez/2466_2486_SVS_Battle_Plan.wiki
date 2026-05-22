@@ -51,7 +51,6 @@
 
 - When you see enemy double or triple rallies, try to time your castle reinforcement so it arrives at the same time as the enemy rallies. If there is a gap between rallies, try to fit your reinforcement into that gap.
 
-- When UNK or pK is holding the castle and there is enough time before enemies arrive, **FC8 troops or Helios troops are preferred**
 - **Please do not send lower troops to the castle --> You will be kicked from the garrison if needed.**
 
 
