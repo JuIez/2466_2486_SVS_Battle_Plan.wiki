@@ -12,7 +12,7 @@
 - FFS was designated as the state alliance holding the castle. WLF will function as the alliance for counter attacks if needed.
 
 > [!IMPORTANT]
-> Before the battle, all the biggest and actives player will join FFS. Alliance will be open starting at **10 UTC**
+> Rally Leaders and active players will join FFS. **Report to FFS at 11:30 UTC**.
 
 - At the start of the battle, all the biggest players gather in FFS to send a solo attack on the castle so we can secure the first garrison.
 - **UNK will be the first castle garrison lead.**
