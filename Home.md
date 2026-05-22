@@ -49,7 +49,7 @@
 
 - Activate pets and, if possible, activate your city buffs. Use 10% deployment capacity buffs, or 20% if you can spare them.
 
-- When there are no rallies from our side and there is enough time before enemy rallies arrive, you can solo turrets. In all other cases, please wait for rallies or reinforcement calls.
+- When there are no rallies from our side and there is enough time before enemy rallies arrive, you can solo turrets. In all other cases, please wait for rallies or reinforcement calls. There will be plenty of rallies to capture turrets so do not worry - many opportunities to kick ass!
 
 - When you see enemy double or triple rallies, try to time your castle reinforcement so it arrives at the same time as the enemy rallies. If there is a gap between rallies, try to fit your reinforcement into that gap.
 
