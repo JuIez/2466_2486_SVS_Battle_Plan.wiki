@@ -55,7 +55,7 @@
 
 
 > [!CAUTION]
-> WEHN YOU HAVE TO GO OFFLINE, GO BACK HOME AND USE SHIELD!
+> WHEN YOU HAVE TO GO OFFLINE, GO BACK HOME AND USE SHIELD!
 
 
 _**Thanks everyone and good luck on Saturday.**_
