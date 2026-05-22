@@ -9,7 +9,8 @@
 
 ### Introduction
 
-- INV was designated as the alliance holding the castle. WLF will function as the alliance for counter attacks if needed.
+- INV was designated as the state alliance holding the castle. WLF will function as the alliance for counter attacks if needed (or anyone else wanna do that?).
+- Before the battle, all the biggest and actives player will join INV. 
 - At the start of the battle, all the biggest players gather in INV to send a solo attack on the castle so we can secure the first garrison.
 - **UNK will be the first castle garrison lead.**
 - **pK is planned as the second castle garrison lead, pending final confirmation.**
