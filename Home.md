@@ -1,7 +1,7 @@
 # Information about SvS battle:
 
 > [!CAUTION]
-> If you are offline --> use shield and set notification to extend it (or use 24h shield).
+> IF YOU ARE OFFLINE --> USE SHILELD AND SET NOTIFICATIONS TO EXTEND IT (OR USE 24H SHIELD).
 
 ### For everyone:
 - Read alliance notices, labels and instructions from players and adjust your ratios according to the newest information
@@ -56,7 +56,7 @@
 
 
 > [!CAUTION]
-> When you have to go offline teleport outside out of the red zone and use shields to stay protected, you cannot use shield in a red zone!
+> WEHN YOU HAVE TO GO OFFLINE, GO BACK HOME AND USE SHIELD!
 
 
 _**Thanks everyone and good luck on Saturday.**_
